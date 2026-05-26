@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="ESCALA-ETICA-2024"
+          version="1.2"
+          xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+          xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                              http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                              http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+
+  <organizations default="ORG-CURSO">
+    <organization identifier="ORG-CURSO">
+      <title>Codigo de Etica y Politicas ESCALA</title>
+      <item identifier="ITEM-CURSO" identifierref="RES-CURSO" isvisible="true">
+        <title>Codigo de Etica y Politicas ESCALA</title>
+        <adlcp:masteryscore>70</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+
+  <resources>
+    <resource identifier="RES-CURSO"
+              type="webcontent"
+              adlcp:scormtype="sco"
+              href="content/modules/index.html">
+      <file href="content/modules/index.html"/>
+      <file href="content/assets/style.css"/>
+      <file href="content/assets/scorm.js"/>
+      <file href="content/assets/course.js"/>
+      <file href="content/assets/course-data.js"/>
+      <file href="logo-symbol.jpg"/>
+      <file href="logo-wordmark.jpg"/>
+    </resource>
+  </resources>
+
+</manifest>
